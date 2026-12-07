@@ -48,6 +48,8 @@ class AutomaticAttendanceSmsTests(TestCase):
         self.assertIn('نفيدكم بغياب الابن محمد', rendered)
         self.assertIn('اليوم الجمعة', rendered)
         self.assertIn('جامع الحمودي', rendered)
+        self.assertNotIn('أحمد المعلم', rendered)
+        self.assertNotIn('للتواصل مع المعلم', rendered)
 
         send_batch.reset_mock()
         self.client.post('/attendance/', {
@@ -82,6 +84,8 @@ class AutomaticAttendanceSmsTests(TestCase):
         self.assertIn('نفيدكم بغياب الابن محمد', rendered)
         self.assertIn('اليوم الجمعة', rendered)
         self.assertIn('جامع الحمودي', rendered)
+        self.assertNotIn('أحمد المعلم', rendered)
+        self.assertNotIn('للتواصل مع المعلم', rendered)
 
         send_batch.reset_mock()
         self.client.post('/preparer-attendance/students/', {

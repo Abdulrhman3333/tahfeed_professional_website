@@ -47,7 +47,7 @@
                 <input type="hidden" name="date" value="{{ target_date|date:'Y-m-d' }}">
                 <label class="form-label">قالب رسالة الغياب</label>
                 <textarea name="absent_sms_template" class="form-control" rows="3">{{ absent_sms_template }}</textarea>
-                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; &#123;&#123;&#123;اسم_المعلم&#125;&#125;&#125; &#123;&#123;&#123;جوال_المعلم&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125; &#123;&#123;&#123;teacher_name&#125;&#125;&#125; &#123;&#123;&#123;teacher_phone&#125;&#125;&#125;)</small>
+                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125;)</small>
                 <div class="d-flex gap-2 flex-wrap mt-3">
                     <button type="button" class="btn btn-danger" onclick="copyPhones('absentPhonesText')">نسخ أرقام الغائبين</button>
                     <button type="submit" name="save_templates" value="1" class="btn btn-outline-primary">حفظ القالب</button>
@@ -65,7 +65,7 @@
                 <input type="hidden" name="date" value="{{ target_date|date:'Y-m-d' }}">
                 <label class="form-label">قالب رسالة الغياب بعذر</label>
                 <textarea name="absent_excused_sms_template" class="form-control" rows="3">{{ absent_excused_sms_template }}</textarea>
-                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; &#123;&#123;&#123;اسم_المعلم&#125;&#125;&#125; &#123;&#123;&#123;جوال_المعلم&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125; &#123;&#123;&#123;teacher_name&#125;&#125;&#125; &#123;&#123;&#123;teacher_phone&#125;&#125;&#125;)</small>
+                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125;)</small>
                 <div class="d-flex gap-2 flex-wrap mt-3">
                     <button type="button" class="btn btn-dark" onclick="copyPhones('absentExcusedPhonesText')">نسخ أرقام الغياب بعذر</button>
                     <button type="submit" name="save_templates" value="1" class="btn btn-outline-primary">حفظ القالب</button>
@@ -83,7 +83,7 @@
                 <input type="hidden" name="date" value="{{ target_date|date:'Y-m-d' }}">
                 <label class="form-label">قالب رسالة التأخر</label>
                 <textarea name="late_sms_template" class="form-control" rows="3">{{ late_sms_template }}</textarea>
-                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; &#123;&#123;&#123;اسم_المعلم&#125;&#125;&#125; &#123;&#123;&#123;جوال_المعلم&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125; &#123;&#123;&#123;teacher_name&#125;&#125;&#125; &#123;&#123;&#123;teacher_phone&#125;&#125;&#125;)</small>
+                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125;)</small>
                 <div class="d-flex gap-2 flex-wrap mt-3">
                     <button type="button" class="btn btn-secondary" onclick="copyPhones('latePhonesText')">نسخ أرقام المتأخرين</button>
                     <button type="submit" name="save_templates" value="1" class="btn btn-outline-primary">حفظ القالب</button>
@@ -101,7 +101,7 @@
                 <input type="hidden" name="date" value="{{ target_date|date:'Y-m-d' }}">
                 <label class="form-label">قالب رسالة الانصراف</label>
                 <textarea name="excused_sms_template" class="form-control" rows="3">{{ excused_sms_template }}</textarea>
-                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; &#123;&#123;&#123;اسم_المعلم&#125;&#125;&#125; &#123;&#123;&#123;جوال_المعلم&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125; &#123;&#123;&#123;teacher_name&#125;&#125;&#125; &#123;&#123;&#123;teacher_phone&#125;&#125;&#125;)</small>
+                <small class="text-muted">المتغيرات المتاحة: &#123;&#123;&#123;الاسم_الأول&#125;&#125;&#125; &#123;&#123;&#123;اليوم&#125;&#125;&#125; &#123;&#123;&#123;التاريخ&#125;&#125;&#125; &#123;&#123;&#123;المجموع&#125;&#125;&#125; (وتدعم أيضاً: &#123;&#123;&#123;total_days&#125;&#125;&#125;)</small>
                 <div class="d-flex gap-2 flex-wrap mt-3">
                     <button type="button" class="btn btn-warning" onclick="copyPhones('excusedPhonesText')">نسخ أرقام المنصرفين</button>
                     <button type="submit" name="save_templates" value="1" class="btn btn-outline-primary">حفظ القالب</button>
